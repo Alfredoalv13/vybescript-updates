@@ -3,16 +3,16 @@
   <channel>
     <title>VybeScript</title>
     <item>
-      <title>Version 0.3.26</title>
-      <sparkle:releaseNotesLink>https://github.com/Alfredoalv13/vybescript-updates/releases/tag/v0.3.26</sparkle:releaseNotesLink>
-      <pubDate>Sat, 12 Dec 2026 09:19:57 +0000</pubDate>
+      <title>Version 0.3.27</title>
+      <sparkle:releaseNotesLink>https://github.com/Alfredoalv13/vybescript-updates/releases/tag/v0.3.27</sparkle:releaseNotesLink>
+      <pubDate>Sat, 12 Dec 2026 09:56:24 +0000</pubDate>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://github.com/Alfredoalv13/vybescript-updates/releases/download/v0.3.26/VybeScript-0.3.26.zip"
-        sparkle:version="38"
-        sparkle:shortVersionString="0.3.26"
-        sparkle:edSignature="vv7V0RceQyMZK3j3WccviEuwtYaOcARn24eiL5qrJc8Pzvjl+8JXZwJrdK5LqppBjQVos6KS5TIl4CGtSYZcCw=="
-        length="209365927"
+        url="https://github.com/Alfredoalv13/vybescript-updates/releases/download/v0.3.27/VybeScript-0.3.27.zip"
+        sparkle:version="39"
+        sparkle:shortVersionString="0.3.27"
+        sparkle:edSignature="HUCbgJpnr5vutMk6f2WFpafpFQYCbQyg8dFWeeYbFVnlQL6XkyIp05kIGMdnaHY9SQMlOvDN7V7IJE7ibpygCg=="
+        length="209367924"
         type="application/octet-stream" />
     </item>
   </channel>
